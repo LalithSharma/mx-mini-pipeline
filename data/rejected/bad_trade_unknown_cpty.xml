@@ -1,0 +1,12 @@
+<trade>
+  <externalRef>OMS-884213</externalRef>
+  <instrument>FX_FORWARD</instrument>
+  <portfolio>FX_PARIS_DESK1</portfolio>
+  <counterparty>CLIENT_UNKNOWN</counterparty>
+  <buyCurrency>EUR</buyCurrency>
+  <buyAmount>5000000</buyAmount>
+  <sellCurrency>USD</sellCurrency>
+  <rate>1.0850</rate>
+  <tradeDate>2026-12-07</tradeDate>
+  <maturityDate>2027-03-09</maturityDate>
+</trade>

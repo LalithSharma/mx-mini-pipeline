@@ -1,0 +1,2 @@
+trade_no,external_ref,pf_code,cpty_code,buy_ccy,buy_amount,sell_ccy,sell_amount,rate,trade_date,maturity_date
+1000000,OMS-884213,FX_PARIS_DESK1,CLIENT_ACME,EUR,5000000.00,USD,5425000.00,1.085000,2026-12-07,2027-03-09
